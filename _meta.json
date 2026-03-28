@@ -1,0 +1,17 @@
+{
+  "ownerId": "wanghao",
+  "slug": "pdf-toolkit",
+  "version": "1.0.1",
+  "publishedAt": 1772384880000,
+  "description": "PDF文件操作工具套件，提供PDF文件的浏览、内容提取、信息分析和基本处理功能",
+  "keywords": ["pdf", "document", "extract", "analysis", "process"],
+  "license": "MIT",
+  "author": {
+    "name": "浩哥",
+    "email": "512975801@qq.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wanghao20150901/openclawkit-pdf.git"
+  }
+}
